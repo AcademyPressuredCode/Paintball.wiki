@@ -12,7 +12,8 @@ Finish Animations
 Important:
 
 `Create Basic Arena
-Develop UI`
+Develop UI
+Create "Dummy Bot" _/ Done (Kindof)`
 
 Unimportant:
 
